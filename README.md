@@ -42,7 +42,7 @@ education:
   - M.Eng. — University of Science and Technology of China (USTC)
   - B.Eng. — University of Electronic Science and Technology of China (UESTC)
 experience:
-  - Former Mixed-Signal IC Design Engineer @ Xinhai Technology (新海科技)
+  - Former Mixed-Signal IC Design Engineer @ Chipsea Technologies (芯海科技)
 contact: liuxuanang287@gmail.com
 
 core_domains:
@@ -93,7 +93,7 @@ core_domains:
     <td width="50%" valign="top">
       <h4>💼 Experience</h4>
       <ul>
-        <li><b>新海科技 (Xinhai Technology)</b><br/>数模混合设计工程师 · <i>Former Mixed-Signal IC Design Engineer</i></li>
+        <li><b>芯海科技 (Chipsea Technologies)</b><br/>数模混合设计工程师 · <i>Former Mixed-Signal IC Design Engineer</i></li>
       </ul>
     </td>
   </tr>
