@@ -38,6 +38,11 @@
 identity: Shaun Liu (XA-Tech)
 primary_role: Analog IC / Power Management (PMIC) Engineer
 cross_domain: Digital IC Front-End & FPGA Prototyping
+education:
+  - M.Eng. — University of Science and Technology of China (USTC)
+  - B.Eng. — University of Electronic Science and Technology of China (UESTC)
+experience:
+  - Former Mixed-Signal IC Design Engineer @ Xinhai Technology (新海科技)
 contact: liuxuanang287@gmail.com
 
 core_domains:
@@ -68,6 +73,28 @@ core_domains:
     <td width="33%" valign="top" align="center">
       <h4>🧩 FPGA Prototyping</h4>
       <p>Rapid hardware emulation, high-speed waveform generation, verification benches, and board-level debug.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `🎓` Education & Experience
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 Education</h4>
+      <ul>
+        <li><b>中国科学技术大学 (USTC)</b> — 硕士 (M.Eng.)</li>
+        <li><b>电子科技大学 (UESTC)</b> — 本科 (B.Eng.)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💼 Experience</h4>
+      <ul>
+        <li><b>新海科技 (Xinhai Technology)</b><br/>数模混合设计工程师 · <i>Former Mixed-Signal IC Design Engineer</i></li>
+      </ul>
     </td>
   </tr>
 </table>
