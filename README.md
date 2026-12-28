@@ -18,6 +18,16 @@
   </a>
 </p>
 
+<!-- Interactive Quick Navigation -->
+<p align="center">
+  <a href="#-whoami"><b>[ Whoami ]</b></a> &nbsp;·&nbsp;
+  <a href="#-engineering-pillars"><b>[ Pillars ]</b></a> &nbsp;·&nbsp;
+  <a href="#-interactive-lab-notes"><b>[ Interactive Notes ]</b></a> &nbsp;·&nbsp;
+  <a href="#-toolchain--stack"><b>[ Toolchain ]</b></a> &nbsp;·&nbsp;
+  <a href="#-github-telemetry"><b>[ Telemetry ]</b></a> &nbsp;·&nbsp;
+  <a href="#-connect"><b>[ Connect ]</b></a>
+</p>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
 </div>
@@ -61,6 +71,54 @@ core_domains:
     </td>
   </tr>
 </table>
+
+---
+
+### `🎛️` Interactive Lab Notes
+
+> *Click any module below to expand / collapse.*
+
+<details>
+<summary><b>🔋 Analog / PMIC Design Focus</b> — Click to expand</summary>
+<br/>
+
+- High-efficiency switching regulators & integrated voltage regulation
+- Fast transient response, loop compensation & stability analysis
+- Low-noise references, precision biasing & analog-digital boundary co-design
+- Multi-corner simulation, mismatch awareness & power-stage efficiency optimization
+
+</details>
+
+<details>
+<summary><b>🧠 Digital IC &amp; FPGA Workflow</b> — Click to expand</summary>
+<br/>
+
+- Algorithm modeling & bit-exact golden verification in Python
+- Synthesizable Verilog / SystemVerilog RTL with pipelined timing closure
+- FPGA prototyping, constraints (XDC) & hardware emulation in Vivado
+- Standard-cell synthesis, fanout buffering, NLDM STA & gate-level simulation
+
+</details>
+
+<details>
+<summary><b>🧭 Engineering Philosophy</b> — Click to expand</summary>
+<br/>
+
+- **Silicon-First Mindset:** Every RTL line and analog block is designed with area, power, noise, and timing margin in mind.
+- **Measure, Don't Guess:** Golden models, corner sweeps, and post-synthesis verification close the gap between theory and hardware.
+- **Clean Interfaces:** Clear boundaries between analog power stages and digital control logic make collaboration effortless.
+
+</details>
+
+<details>
+<summary><b>📬 Collaboration &amp; Confidentiality</b> — Click to expand</summary>
+<br/>
+
+- Open to discussions on **Analog PMIC**, **Mixed-Signal Control**, **Digital IC Front-End**, and **FPGA Prototyping**.
+- Active engineering repositories are kept **private** for confidentiality.
+- Feel free to reach out via <a href="mailto:liuxuanang287@gmail.com"><b>liuxuanang287@gmail.com</b></a>.
+
+</details>
 
 ---
 
