@@ -165,6 +165,30 @@ core_domains:
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
 </div>
 
+### `🎮` Pixel IC Arcade
+
+<div align="center">
+  <img src="./assets/pixel-ic-lab.svg" width="96%" alt="Pixel IC Lab" />
+</div>
+
+<details>
+<summary><b>🕹️ Player Stats &amp; Easter Egg</b> — Click to expand</summary>
+<br/>
+
+```text
++--------------------------------------------------+
+| PLAYER   : XA-Tech (Shaun Liu)                   |
+| CLASS    : Analog PMIC + Digital / FPGA Mage     |
+| PASSIVE  : +99% Timing Closure Luck              |
+| BUFF     : Coffee -> Clean Waveforms             |
+| STATUS   : [████████████] 100% Charged           |
++--------------------------------------------------+
+```
+
+</details>
+
+---
+
 ### `📊` GitHub Telemetry
 
 <div align="center">

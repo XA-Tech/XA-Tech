@@ -1,0 +1,117 @@
+<svg width="880" height="150" viewBox="0 0 880 150" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- Retro Dark Pixel Background -->
+  <rect width="880" height="150" rx="8" fill="#050814"/>
+  <rect x="2" y="2" width="876" height="146" rx="6" fill="none" stroke="#1e293b" stroke-width="4"/>
+  <rect x="6" y="6" width="868" height="138" rx="4" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Subtle pixel stars -->
+  <g fill="#38bdf8" fill-opacity="0.55">
+    <rect x="44" y="26" width="4" height="4"/>
+    <rect x="148" y="42" width="4" height="4"/>
+    <rect x="260" y="24" width="4" height="4"/>
+    <rect x="620" y="28" width="4" height="4"/>
+    <rect x="730" y="46" width="4" height="4"/>
+    <rect x="820" y="26" width="4" height="4"/>
+  </g>
+  <g fill="#f59e0b" fill-opacity="0.7">
+    <rect x="96" y="114" width="4" height="4"/>
+    <rect x="774" y="112" width="4" height="4"/>
+  </g>
+
+  <!-- Ground pixel track (PCB trace) -->
+  <rect x="30" y="118" width="820" height="6" fill="#0f2744"/>
+  <rect x="30" y="120" width="820" height="2" fill="#2dd4bf" fill-opacity="0.5"/>
+
+  <!-- Left Pixel Coffee Mug (Fuel) -->
+  <g transform="translate(86, 68)">
+    <rect x="0" y="16" width="28" height="26" fill="#cbd5e1"/>
+    <rect x="4" y="20" width="20" height="18" fill="#78350f"/>
+    <rect x="28" y="22" width="8" height="4" fill="#cbd5e1"/>
+    <rect x="32" y="26" width="4" height="8" fill="#cbd5e1"/>
+    <rect x="28" y="34" width="8" height="4" fill="#cbd5e1"/>
+    <!-- Animated pixel steam -->
+    <rect x="6" y="6" width="4" height="6" fill="#e2f1ff" fill-opacity="0.6">
+      <animate attributeName="y" values="8;0;8" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="4" width="4" height="6" fill="#e2f1ff" fill-opacity="0.6">
+      <animate attributeName="y" values="6;-2;6" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Center Pixel IC Chip Mascot -->
+  <g transform="translate(384, 34)">
+    <!-- Pins Left & Right -->
+    <g fill="#f59e0b">
+      <rect x="-12" y="16" width="12" height="6"/>
+      <rect x="-12" y="30" width="12" height="6"/>
+      <rect x="-12" y="44" width="12" height="6"/>
+      <rect x="-12" y="58" width="12" height="6"/>
+      <rect x="112" y="16" width="12" height="6"/>
+      <rect x="112" y="30" width="12" height="6"/>
+      <rect x="112" y="44" width="12" height="6"/>
+      <rect x="112" y="58" width="12" height="6"/>
+    </g>
+    <!-- Pins Top & Bottom -->
+    <g fill="#f59e0b">
+      <rect x="20" y="-10" width="6" height="10"/>
+      <rect x="38" y="-10" width="6" height="10"/>
+      <rect x="56" y="-10" width="6" height="10"/>
+      <rect x="74" y="-10" width="6" height="10"/>
+      <rect x="92" y="-10" width="6" height="10"/>
+      <rect x="20" y="76" width="6" height="8"/>
+      <rect x="38" y="76" width="6" height="8"/>
+      <rect x="56" y="76" width="6" height="8"/>
+      <rect x="74" y="76" width="6" height="8"/>
+      <rect x="92" y="76" width="6" height="8"/>
+    </g>
+    <!-- Chip Body -->
+    <rect x="0" y="0" width="112" height="76" fill="#0d2238" stroke="#2dd4bf" stroke-width="4"/>
+    <rect x="8" y="8" width="96" height="60" fill="#061224"/>
+    <!-- Cute Pixel Eyes (blinking) -->
+    <rect x="26" y="24" width="14" height="14" fill="#2dd4bf">
+      <animate attributeName="height" values="14;14;4;14;14" keyTimes="0;0.85;0.9;0.95;1" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="72" y="24" width="14" height="14" fill="#2dd4bf">
+      <animate attributeName="height" values="14;14;4;14;14" keyTimes="0;0.85;0.9;0.95;1" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Pixel Eye Highlights -->
+    <rect x="28" y="26" width="4" height="4" fill="#e2f1ff"/>
+    <rect x="74" y="26" width="4" height="4" fill="#e2f1ff"/>
+    <!-- Pixel Smile -->
+    <rect x="44" y="48" width="24" height="4" fill="#38bdf8"/>
+    <rect x="40" y="44" width="4" height="4" fill="#38bdf8"/>
+    <rect x="68" y="44" width="4" height="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- Moving Pixel Electron Packet (Left -> Chip -> Right) -->
+  <rect x="130" y="114" width="10" height="10" fill="#2dd4bf">
+    <animate attributeName="x" values="130;370" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="500" y="114" width="10" height="10" fill="#38bdf8">
+    <animate attributeName="x" values="500;760" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Pixel Battery / Power Bar -->
+  <g transform="translate(744, 70)">
+    <rect x="0" y="10" width="46" height="28" fill="none" stroke="#cbd5e1" stroke-width="4"/>
+    <rect x="46" y="18" width="6" height="12" fill="#cbd5e1"/>
+    <rect x="6" y="16" width="8" height="16" fill="#22c55e"/>
+    <rect x="18" y="16" width="8" height="16" fill="#22c55e"/>
+    <rect x="30" y="16" width="8" height="16" fill="#2dd4bf">
+      <animate attributeName="opacity" values="0.2;1;1;0.2" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Pixel Text Labels -->
+  <text x="172" y="48" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#38bdf8">
+    [ CAFE -> SILICON ]
+  </text>
+  <text x="546" y="48" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#2dd4bf">
+    [ TIMING: MET ✓ ]
+  </text>
+  <text x="440" y="140" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#94a3b8">
+    LEVEL: PMIC + FPGA  ·  PRESS START TO DEBUG
+  </text>
+</svg>
