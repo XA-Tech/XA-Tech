@@ -5,17 +5,22 @@
 
 <!-- Typing Animation Subtitle -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=780&lines=Analog+IC+%26+Power+Management+(PMIC)+Engineer;Mixed-Signal+Control+%7C+Digital+IC+%26+FPGA+Design;From+Transistor-Level+Silicon+to+Synthesizable+RTL;Precision+%C2%B7+Efficiency+%C2%B7+High-Speed+Timing+Closure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=2DD4BF&center=true&vCenter=true&width=800&lines=Analog+IC+%26+Power+Management+(PMIC)+Engineer;Mixed-Signal+Control+%7C+Digital+IC+%26+FPGA+Design;From+Transistor-Level+Silicon+to+Synthesizable+RTL;Precision+%C2%B7+Efficiency+%C2%B7+High-Speed+Timing+Closure" alt="Typing SVG" />
 </div>
 
+<!-- Quick Badges & Contact -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=XA-Tech&label=Profile%20Views&color=0d9488&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Role-Analog%20PMIC%20Engineer-0284c7?style=flat-square" alt="Role" />
   <img src="https://img.shields.io/badge/Also-Digital%20IC%20%26%20FPGA-0d9488?style=flat-square" alt="Also" />
-  <img src="https://img.shields.io/badge/Labs-Private%20Research-6366f1?style=flat-square" alt="Labs" />
+  <a href="mailto:liuxuanang287@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-liuxuanang287%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+</div>
 
 ### `>_` Whoami
 
@@ -23,6 +28,7 @@
 identity: Shaun Liu (XA-Tech)
 primary_role: Analog IC / Power Management (PMIC) Engineer
 cross_domain: Digital IC Front-End & FPGA Prototyping
+contact: liuxuanang287@gmail.com
 
 core_domains:
   analog_pmic:
@@ -61,27 +67,43 @@ core_domains:
 ### `🛠️` Toolchain & Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Analog_PMIC-0b192c?style=for-the-badge&logo=electrolux&logoColor=2dd4bf" />
-  <img src="https://img.shields.io/badge/Verilog-0b192c?style=for-the-badge&logo=microchip&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/SystemVerilog-0b192c?style=for-the-badge&logo=buffer&logoColor=818cf8" />
-  <img src="https://img.shields.io/badge/Xilinx_Vivado-0b192c?style=for-the-badge&logo=amd&logoColor=f87171" />
-  <img src="https://img.shields.io/badge/Yosys_EDA-0b192c?style=for-the-badge&logo=linux&logoColor=f59e0b" />
-  <img src="https://img.shields.io/badge/Python-0b192c?style=for-the-badge&logo=python&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Git-0b192c?style=for-the-badge&logo=git&logoColor=fb923c" />
+  <img src="https://img.shields.io/badge/Analog_PMIC-071629?style=for-the-badge&logo=electrolux&logoColor=2dd4bf" />
+  <img src="https://img.shields.io/badge/Verilog-071629?style=for-the-badge&logo=microchip&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/SystemVerilog-071629?style=for-the-badge&logo=buffer&logoColor=818cf8" />
+  <img src="https://img.shields.io/badge/Xilinx_Vivado-071629?style=for-the-badge&logo=amd&logoColor=f87171" />
+  <img src="https://img.shields.io/badge/Yosys_EDA-071629?style=for-the-badge&logo=linux&logoColor=f59e0b" />
+  <img src="https://img.shields.io/badge/Python-071629?style=for-the-badge&logo=python&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Git-071629?style=for-the-badge&logo=git&logoColor=fb923c" />
 </p>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+</div>
 
 ### `📊` GitHub Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XA-Tech&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=070d18&title_color=2dd4bf&icon_color=38bdf8&text_color=cbd5e1" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XA-Tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=070d18&title_color=2dd4bf&text_color=cbd5e1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XA-Tech&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=050814&title_color=2dd4bf&icon_color=38bdf8&text_color=cbd5e1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XA-Tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=050814&title_color=2dd4bf&text_color=cbd5e1" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=XA-Tech&theme=tokyonight&hide_border=true&background=070d18&stroke=1e293b&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf&sideLabels=cbd5e1" />
+  <img src="https://streak-stats.demolab.com?user=XA-Tech&theme=tokyonight&hide_border=true&background=050814&stroke=1e293b&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf&sideLabels=cbd5e1" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XA-Tech&bg_color=050814&color=2dd4bf&line=38bdf8&point=ffffff&area=true&area_color=0d9488&hide_border=true" width="96%" alt="Activity Graph" />
+</div>
+
+---
+
+### `📫` Connect
+
+<p align="center">
+  <a href="mailto:liuxuanang287@gmail.com">
+    <img src="https://img.shields.io/badge/Email-liuxuanang287%40gmail.com-0d9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <!-- Animated Footer -->
 <div align="center">
